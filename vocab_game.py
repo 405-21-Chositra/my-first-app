@@ -147,43 +147,43 @@ st.divider()
 # 3. ช่องรับคำตอบ (ใช้ value ผูกกับตัวแปรตรงๆ เพื่อสั่งเคลียร์ได้)
 ans1 = st.text_input(
   "ข้อ 1:An `a_ _le`.🍎",
-  value=st.session_state.ans1
+  value=st.session_state.ans1_val
 )
 ans2 = st.text_input(
   "ข้อ 2:An `f_sh`.🐟",
-  value=st.session_state.ans2
+  value=st.session_state.ans2_val
 )
 ans3 = st.text_input(
   "ข้อ 3:An `ch_ _ry`.🍒",
-  value=st.session_state.ans3
+  value=st.session_state.ans3_val
 )
 ans4 = st.text_input(
   "ข้อ 4:An `a_ oc_do`.🥑",
-  value=st.session_state.ans4
+  value=st.session_state.ans4_val
 )
 ans5 = st.text_input(
   "ข้อ 5:An `le_o_`.🍋",
-  value=st.session_state.ans5
+  value=st.session_state.ans5_val
 )
 ans6 = st.text_input(
   "ข้อ 6:An `p_n_il`.✏️",
-  value=st.session_state.ans6
+  value=st.session_state.ans6_val
 )
 ans7 = st.text_input(
   "ข้อ 7:An `r_l_r`.📏",
-  value=st.session_state.ans7
+  value=st.session_state.ans7_val
 )
 ans8 = st.text_input(
   "ข้อ 8:An `c_r`.🚗",
-  value=st.session_state.ans8
+  value=st.session_state.ans8_val
 )
-ans2 = st.text_input(
-  "ข้อ 2:An `ba_lo_n`.🎈",
-  value=st.session_state.ans2
+ans9 = st.text_input(
+  "ข้อ 9:An `ba_lo_n`.🎈",
+  value=st.session_state.ans9_val
 )
 ans10 = st.text_input(
   "ข้อ 10:An `bl_ebe_ _y`.🫐",
-  value=st.session_state.ans10
+  value=st.session_state.ans10_val
 )
 
 # อัปเดตค่าล่าสุดเข้าตัวแปร
