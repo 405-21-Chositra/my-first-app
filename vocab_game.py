@@ -121,7 +121,7 @@ def show_result_dialog(ans1,ans2):
   else:
     st.error(f"❌ ข้อ 10:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
 
-st.info(f"🏆ได้คะแนนรวม:{score} คะแนน")
+st.info(f"🏆ได้คะแนนรวม:{score}คะแนน")
 
 if score ==2:
   st.sccess("🎉You win!")
