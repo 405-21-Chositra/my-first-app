@@ -52,70 +52,70 @@ def show_result_dialog(ans1,ans2):
   u_ans2 = ans2.strip().lower()
 
   # ตรวจข้อ 1
-  if u_ans1 == "apple"
+  if u_ans1 == "apple":
     st.success("✅ ข้อ 1:ถูกต้อง")
     score += 1
   else:
     st.error(f"❌ ข้อ 1:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
 
   # ตรวจข้อ 2
-  if u_ans2 == "fish"
+  if u_ans2 == "fish":
     st.success("✅ ข้อ 2:ถูกต้อง")
     score += 1
   else:
     st.error(f"❌ ข้อ 2:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
 
   # ตรวจข้อ 3
-  if u_ans3 == "cherry"
+  if u_ans3 == "cherry":
     st.success("✅ ข้อ 3:ถูกต้อง")
     score += 1
   else:
     st.error(f"❌ ข้อ 3:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
 
   # ตรวจข้อ 4
-  if u_ans4 == "avocado"
+  if u_ans4 == "avocado":
     st.success("✅ ข้อ 4:ถูกต้อง")
     score += 1
   else:
     st.error(f"❌ ข้อ 4:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
 
   # ตรวจข้อ 5
-  if u_ans5 == "lemon"
+  if u_ans5 == "lemon":
     st.success("✅ ข้อ 5:ถูกต้อง")
     score += 1
   else:
     st.error(f"❌ ข้อ 5:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
 
   # ตรวจข้อ 6
-  if u_ans6 == "pencil"
+  if u_ans6 == "pencil":
     st.success("✅ ข้อ 6:ถูกต้อง")
     score += 1
   else:
     st.error(f"❌ ข้อ 6:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
 
 # ตรวจข้อ 7
-  if u_ans7 == "ruler"
+  if u_ans7 == "ruler":
     st.success("✅ ข้อ 7:ถูกต้อง")
     score += 1
   else:
     st.error(f"❌ ข้อ 7:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
 
 # ตรวจข้อ 8
-  if u_ans8 == "car"
+  if u_ans8 == "car":
     st.success("✅ ข้อ 8:ถูกต้อง")
     score += 1
   else:
     st.error(f"❌ ข้อ 8:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
     
     # ตรวจข้อ 9
-  if u_ans9 == "balloon"
+  if u_ans9 == "balloon":
     st.success("✅ ข้อ 9:ถูกต้อง")
     score += 1
   else:
     st.error(f"❌ ข้อ 9:ยังไม่ถูกต้อง (คุณตอบ'{u_ans}')")
 
 # ตรวจข้อ 10
-  if u_ans10 == "blueberry"
+  if u_ans10 == "blueberry":
     st.success("✅ ข้อ 10:ถูกต้อง")
     score += 1
   else:
