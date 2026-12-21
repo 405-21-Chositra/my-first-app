@@ -150,7 +150,7 @@ ans1 = st.text_input(
   value=st.session_state.ans1_val
 )
 ans2 = st.text_input(
-  "ข้อ 2:An `f_sh`.🐟",
+  "ข้อ 2:Cats love to eat `f_sh`.🐟",
   value=st.session_state.ans2_val
 )
 ans3 = st.text_input(
