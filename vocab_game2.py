@@ -1,6 +1,6 @@
 import time
 import streamlit as st
-st.title("🕛 เกมเติมคำศัพท์จับเวลา")
+st.title("⏱️เกมเติมคำศัพท์จับเวลา")
 
 # 1.กำหนดค่าเริ่มต้นใน session_state ถ้ายังไม่มี
 if"ans1_val" not in st.session_state:
@@ -134,7 +134,7 @@ st.button("🎮 เริ่มเล่นเกม",on_click=reset_game)
 
 # 2.แถบแสดงเวลานับถอยหลัง
 if"start"in st.session_state and not st.session_state.get("is_ended",False):
-  time_left = int(30 - (time.time() - st.session_state.start))
+  time_left = int(60 - (time.time() - st.session_state.start))
 
   if time_left> 0:
     st.error(f"⌛เหลือเวลา:{time_left}วินาที")
@@ -146,7 +146,7 @@ st.divider()
 
 # 3. ช่องรับคำตอบ (ใช้ value ผูกกับตัวแปรตรงๆ เพื่อสั่งเคลียร์ได้)
 ans1 = st.text_input(
-  "ข้อ 1:An `a_ _le`.🍎",
+  "ข้อ 1:An `a_ _le`a day keeps the doctor away.🍎",
   value=st.session_state.ans1_val
 )
 ans2 = st.text_input(
